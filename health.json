@@ -1,42 +1,44 @@
 {
-  "checked_at_utc": "2026-11-30T14:00:00.662689+00:00",
+  "checked_at_utc": "2026-12-04T04:34:23.514207+00:00",
   "location": "GitHub hosted runner",
   "published": true,
-  "candidates": 121,
-  "unapproved_candidates_not_requested": 748,
+  "candidates": 119,
+  "unapproved_candidates_not_requested": 753,
   "channels_passed": 64,
-  "backup_channels": 53,
-  "failed_probes": 12,
+  "backup_channels": 50,
+  "failed_probes": 11,
   "source_errors": [],
   "missing_channels": [
     "延边卫视"
   ],
   "failure_reasons": {
-    "深圳卫视": {
-      "TimeoutError": 1
-    },
-    "CCTV3": {
+    "CCTV16": {
       "ValueError: Live playlist did not advance": 1
     },
-    "CCTV5": {
-      "ValueError: Live playlist did not advance": 1,
-      "ValueError: HTML or script response rejected before reading body": 3
+    "三沙卫视": {
+      "ValueError: Live playlist did not advance": 1
     },
     "北京卫视": {
       "ValueError: Off-origin media reference rejected": 1
     },
-    "广西卫视": {
+    "四川卫视": {
       "ValueError: Live playlist did not advance": 1
+    },
+    "安多卫视": {
+      "URLError": 2
     },
     "延边卫视": {
-      "gaierror": 1,
-      "ValueError: Live playlist did not advance": 1
-    },
-    "新疆卫视": {
-      "ValueError: Live playlist did not advance": 1
+      "TimeoutError": 1
     },
     "湖南卫视": {
       "ValueError: Off-origin media reference rejected": 1
+    },
+    "西藏卫视": {
+      "ValueError: Live playlist did not advance": 1,
+      "ValueError: HTML or script response rejected before reading body": 1
+    },
+    "陕西卫视": {
+      "ValueError: Live playlist did not advance": 1
     }
   },
   "note": "Only selected per-channel entry origins are probed. Public M3U8 redirects are bounded and checked without reading redirect-page bodies; blocked hosts and private addresses are rejected. Media must remain on the selected or resolved playlist origin. Two advancing segments are checked. This is not a safety certification or guarantee of home playback.",
@@ -49,7 +51,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 6.43
+      "seconds": 3.7
     },
     "ffzyapi.com": {
       "catalogue_ok": true,
@@ -59,7 +61,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.81
+      "seconds": 2.23
     },
     "zuidazy.co": {
       "catalogue_ok": true,
@@ -69,7 +71,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.31
+      "seconds": 0.68
     },
     "1080zyk4.com": {
       "catalogue_ok": true,
@@ -79,7 +81,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.65
+      "seconds": 1.92
     },
     "cj.lzcaiji.com": {
       "catalogue_ok": true,
@@ -89,7 +91,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.63
+      "seconds": 3.13
     },
     "ikunzy.com": {
       "catalogue_ok": true,
@@ -99,7 +101,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.69
+      "seconds": 0.94
     },
     "caiji.moduapi.cc": {
       "catalogue_ok": true,
@@ -109,7 +111,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.8
+      "seconds": 0.97
     },
     "www.huyaapi.com": {
       "catalogue_ok": true,
@@ -129,7 +131,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.78
+      "seconds": 2.5
     }
   },
   "vod_note": "Catalogue and one poster header checked; not a malware scan or full playback guarantee. Review flags require attention; sources retained on transient cloud failures."
