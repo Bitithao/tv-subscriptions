@@ -1,44 +1,45 @@
 {
-  "checked_at_utc": "2026-12-04T04:34:23.514207+00:00",
+  "checked_at_utc": "2026-12-06T12:12:41.653625+00:00",
   "location": "GitHub hosted runner",
   "published": true,
-  "candidates": 119,
-  "unapproved_candidates_not_requested": 753,
-  "channels_passed": 64,
-  "backup_channels": 50,
-  "failed_probes": 11,
+  "candidates": 133,
+  "unapproved_candidates_not_requested": 891,
+  "channels_passed": 67,
+  "backup_channels": 53,
+  "failed_probes": 14,
   "source_errors": [],
-  "missing_channels": [
-    "延边卫视"
-  ],
+  "missing_channels": [],
   "failure_reasons": {
-    "CCTV16": {
-      "ValueError: Live playlist did not advance": 1
+    "TVB翡翠台": {
+      "TimeoutError": 1
     },
-    "三沙卫视": {
-      "ValueError: Live playlist did not advance": 1
+    "深圳卫视": {
+      "TimeoutError": 2
     },
-    "北京卫视": {
-      "ValueError: Off-origin media reference rejected": 1
+    "广东珠江": {
+      "ValueError: HTML or script response rejected before reading body": 1
     },
-    "四川卫视": {
+    "CCTV5": {
+      "ValueError: Live playlist did not advance": 1,
+      "ValueError: HTML or script response rejected before reading body": 3
+    },
+    "东南卫视": {
       "ValueError: Live playlist did not advance": 1
     },
     "安多卫视": {
-      "URLError": 2
+      "URLError": 1
+    },
+    "广东新闻": {
+      "ValueError: HTML or script response rejected before reading body": 1
     },
     "延边卫视": {
-      "TimeoutError": 1
+      "ValueError: Live playlist did not advance": 1
     },
     "湖南卫视": {
       "ValueError: Off-origin media reference rejected": 1
     },
     "西藏卫视": {
-      "ValueError: Live playlist did not advance": 1,
       "ValueError: HTML or script response rejected before reading body": 1
-    },
-    "陕西卫视": {
-      "ValueError: Live playlist did not advance": 1
     }
   },
   "note": "Only selected per-channel entry origins are probed. Public M3U8 redirects are bounded and checked without reading redirect-page bodies; blocked hosts and private addresses are rejected. Media must remain on the selected or resolved playlist origin. Two advancing segments are checked. This is not a safety certification or guarantee of home playback.",
@@ -51,7 +52,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.7
+      "seconds": 3.51
     },
     "ffzyapi.com": {
       "catalogue_ok": true,
@@ -61,7 +62,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.23
+      "seconds": 1.62
     },
     "zuidazy.co": {
       "catalogue_ok": true,
@@ -71,7 +72,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.68
+      "seconds": 0.42
     },
     "1080zyk4.com": {
       "catalogue_ok": true,
@@ -81,7 +82,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.92
+      "seconds": 2.01
     },
     "cj.lzcaiji.com": {
       "catalogue_ok": true,
@@ -91,7 +92,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.13
+      "seconds": 3.92
     },
     "ikunzy.com": {
       "catalogue_ok": true,
@@ -101,7 +102,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.94
+      "seconds": 0.71
     },
     "caiji.moduapi.cc": {
       "catalogue_ok": true,
@@ -111,7 +112,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.97
+      "seconds": 1.17
     },
     "www.huyaapi.com": {
       "catalogue_ok": true,
@@ -121,7 +122,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.66
+      "seconds": 0.71
     },
     "360zy.com": {
       "catalogue_ok": true,
@@ -131,7 +132,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.5
+      "seconds": 1.85
     }
   },
   "vod_note": "Catalogue and one poster header checked; not a malware scan or full playback guarantee. Review flags require attention; sources retained on transient cloud failures."
