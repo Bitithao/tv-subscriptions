@@ -1,47 +1,44 @@
 {
-  "checked_at_utc": "2026-12-10T18:33:18.541601+00:00",
+  "checked_at_utc": "2026-12-12T18:32:24.279204+00:00",
   "location": "GitHub hosted runner",
   "published": true,
-  "candidates": 134,
-  "unapproved_candidates_not_requested": 893,
-  "channels_passed": 67,
-  "backup_channels": 50,
-  "failed_probes": 14,
+  "candidates": 131,
+  "unapproved_candidates_not_requested": 787,
+  "channels_passed": 66,
+  "backup_channels": 49,
+  "failed_probes": 12,
   "source_errors": [],
-  "missing_channels": [],
+  "missing_channels": [
+    "安多卫视"
+  ],
   "failure_reasons": {
-    "广东珠江": {
-      "ValueError: HTML or script response rejected before reading body": 1
+    "TVB翡翠台": {
+      "HTTPError: 500": 1
     },
     "CCTV5": {
       "ValueError: HTML or script response rejected before reading body": 3
     },
-    "CCTV11": {
+    "北京卫视": {
+      "ValueError: Off-origin media reference rejected": 1
+    },
+    "厦门卫视": {
       "ValueError: Live playlist did not advance": 1
     },
-    "天津卫视": {
+    "宁夏卫视": {
       "ValueError: Live playlist did not advance": 1
     },
     "安多卫视": {
+      "HTTPError: 404": 1,
       "URLError": 1
     },
-    "广东新闻": {
-      "ValueError: HTML or script response rejected before reading body": 1
-    },
-    "广东民生": {
-      "ValueError: Live playlist did not advance": 1
-    },
-    "延边卫视": {
-      "ValueError: Live playlist did not advance": 2
-    },
-    "新疆卫视": {
-      "ValueError: Live playlist did not advance": 1
-    },
-    "湖北卫视": {
-      "ValueError: Live playlist did not advance": 1
+    "河北卫视": {
+      "ValueError: Media redirect limit exceeded": 1
     },
     "湖南卫视": {
       "ValueError: Off-origin media reference rejected": 1
+    },
+    "黑龙江卫视": {
+      "ValueError: Media redirect limit exceeded": 1
     }
   },
   "note": "Only selected per-channel entry origins are probed. Public M3U8 redirects are bounded and checked without reading redirect-page bodies; blocked hosts and private addresses are rejected. Media must remain on the selected or resolved playlist origin. Two advancing segments are checked. This is not a safety certification or guarantee of home playback.",
@@ -54,7 +51,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.21
+      "seconds": 3.81
     },
     "ffzyapi.com": {
       "catalogue_ok": true,
@@ -64,7 +61,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.79
+      "seconds": 2.33
     },
     "zuidazy.co": {
       "catalogue_ok": true,
@@ -74,7 +71,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.51
+      "seconds": 0.41
     },
     "1080zyk4.com": {
       "catalogue_ok": true,
@@ -84,7 +81,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.85
+      "seconds": 1.73
     },
     "cj.lzcaiji.com": {
       "catalogue_ok": true,
@@ -94,7 +91,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.38
+      "seconds": 3.35
     },
     "ikunzy.com": {
       "catalogue_ok": true,
@@ -104,7 +101,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.93
+      "seconds": 0.77
     },
     "caiji.moduapi.cc": {
       "catalogue_ok": true,
@@ -114,7 +111,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.09
+      "seconds": 1.12
     },
     "www.huyaapi.com": {
       "catalogue_ok": true,
@@ -124,7 +121,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.65
+      "seconds": 0.85
     },
     "360zy.com": {
       "catalogue_ok": true,
@@ -134,7 +131,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.6
+      "seconds": 2.19
     }
   },
   "vod_note": "Catalogue and one poster header checked; not a malware scan or full playback guarantee. Review flags require attention; sources retained on transient cloud failures."
