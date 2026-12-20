@@ -1,909 +1,933 @@
 {
-  "published_at": "2026-12-18T09:51:39.649915+00:00",
+  "published_at": "2026-12-20T09:35:05.177317+00:00",
   "selected": [
     {
       "name": "TVB翡翠台",
       "url": "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8",
       "logo": "",
       "source": "Selected direct candidate",
-      "checked_at": 1797587244.5649989,
-      "probe_ms": 14736
+      "checked_at": 1797759031.351581,
+      "probe_ms": 12606
     },
     {
       "name": "广东卫视",
       "url": "http://58.56.162.102:4466/newlive/live/hls/25/live.m3u8",
       "logo": "",
       "source": "Selected direct candidate",
-      "checked_at": 1797587244.3032525,
-      "probe_ms": 14474
+      "checked_at": 1797759041.1060572,
+      "probe_ms": 22360
     },
     {
       "name": "深圳卫视",
       "url": "http://61.136.172.236:9901/tsfile/live/0126_1.m3u8",
       "logo": "",
       "source": "Selected direct candidate",
-      "checked_at": 1797587275.2243078,
-      "probe_ms": 45395
-    },
-    {
-      "name": "浙江卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png",
-      "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/zjws.m3u8",
-      "checked_at": 1797587241.9642608,
-      "probe_ms": 12134
-    },
-    {
-      "name": "大湾区卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大湾区卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/nfws.m3u8",
-      "checked_at": 1797587241.9721205,
-      "probe_ms": 12138
-    },
-    {
-      "name": "广东珠江",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/gdzj.m3u8",
-      "checked_at": 1797587241.9718528,
-      "probe_ms": 12136
-    },
-    {
-      "name": "CCTV1",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png",
-      "source": "CCSH",
-      "url": "http://173.208.234.146/live/cctv1.m3u8",
-      "checked_at": 1797587254.2277257,
-      "probe_ms": 12132
-    },
-    {
-      "name": "CCTV2",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png",
-      "source": "CCSH",
-      "url": "http://173.208.234.146/live/cctv2.m3u8",
-      "checked_at": 1797587257.0779572,
-      "probe_ms": 12122
-    },
-    {
-      "name": "CCTV3",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-      "checked_at": 1797587267.2544913,
-      "probe_ms": 13150
-    },
-    {
-      "name": "CCTV4",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/cctv4hd.m3u8",
-      "checked_at": 1797587267.1915731,
-      "probe_ms": 12120
-    },
-    {
-      "name": "CCTV5",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png",
-      "source": "CCSH",
-      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009",
-      "checked_at": 1797587278.4057674,
-      "probe_ms": 12059
-    },
-    {
-      "name": "CCTV5+",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5+.png",
-      "source": "Previously selected",
-      "url": "http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv",
-      "checked_at": 1797587282.9582505,
-      "probe_ms": 16207
-    },
-    {
-      "name": "CCTV6",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png",
-      "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/cctv6.m3u8",
-      "checked_at": 1797587281.321664,
-      "probe_ms": 12119
-    },
-    {
-      "name": "CCTV7",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
-      "checked_at": 1797587292.7643373,
-      "probe_ms": 12442
-    },
-    {
-      "name": "CCTV8",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png",
-      "source": "CCSH",
-      "url": "http://173.208.234.146/live/cctv8.m3u8",
-      "checked_at": 1797587292.5196016,
-      "probe_ms": 12136
-    },
-    {
-      "name": "CCTV9",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV9.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
-      "checked_at": 1797587311.2194304,
-      "probe_ms": 12125
-    },
-    {
-      "name": "CCTV10",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV10.png",
-      "source": "CCSH",
-      "url": "http://173.208.234.146/live/cctv10.m3u8",
-      "checked_at": 1797587302.7975178,
-      "probe_ms": 12122
-    },
-    {
-      "name": "CCTV11",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV11.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/cctv11hd.m3u8",
-      "checked_at": 1797587305.5718908,
-      "probe_ms": 12117
-    },
-    {
-      "name": "CCTV12",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV12.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-      "checked_at": 1797587307.1663888,
-      "probe_ms": 12129
-    },
-    {
-      "name": "CCTV13",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV13.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
-      "checked_at": 1797587317.860696,
-      "probe_ms": 13211
-    },
-    {
-      "name": "CCTV14",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV14.png",
-      "source": "CCSH",
-      "url": "http://173.208.212.130:8181/1080p/cctv14.m3u8",
-      "checked_at": 1797587317.071824,
-      "probe_ms": 12183
-    },
-    {
-      "name": "CCTV15",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV15.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/cctv15hd.m3u8",
-      "checked_at": 1797587323.3530858,
-      "probe_ms": 12133
-    },
-    {
-      "name": "CCTV16",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV16.png",
-      "source": "CCSH",
-      "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
-      "checked_at": 1797587328.0748446,
-      "probe_ms": 13148
-    },
-    {
-      "name": "CCTV17",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-      "checked_at": 1797587330.8199894,
-      "probe_ms": 13122
-    },
-    {
-      "name": "三沙卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/ssws.m3u8",
-      "checked_at": 1797587329.986299,
-      "probe_ms": 12125
-    },
-    {
-      "name": "东南卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/dnwshd.m3u8",
-      "checked_at": 1797587331.2043867,
-      "probe_ms": 11919
-    },
-    {
-      "name": "东方卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/dfwshd.m3u8",
-      "checked_at": 1797587341.3294027,
-      "probe_ms": 12132
-    },
-    {
-      "name": "东森美洲卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东森美洲卫视.png",
-      "source": "Previously selected",
-      "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
-      "checked_at": 1797587343.1860378,
-      "probe_ms": 7704
-    },
-    {
-      "name": "云南卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/ynwshd.m3u8",
-      "checked_at": 1797587353.2292433,
-      "probe_ms": 11926
-    },
-    {
-      "name": "人间卫视",
-      "logo": "https://tb.zbds.top/logo/人间卫视.png",
-      "source": "Previously selected",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "checked_at": 1797587355.3293135,
-      "probe_ms": 13218
-    },
-    {
-      "name": "兵团卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/btws.m3u8",
-      "checked_at": 1797587355.7001262,
-      "probe_ms": 12137
-    },
-    {
-      "name": "内蒙古卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/nmgws.m3u8",
-      "checked_at": 1797587359.1865995,
-      "probe_ms": 14182
-    },
-    {
-      "name": "农林卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png",
-      "source": "Previously selected",
-      "url": "http://222.90.21.30:9901/hls/66/index.m3u8",
-      "checked_at": 1797587362.1551971,
-      "probe_ms": 11220
-    },
-    {
-      "name": "北京卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/bjwshd.m3u8",
-      "checked_at": 1797587367.5168803,
-      "probe_ms": 12187
-    },
-    {
-      "name": "南方卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南方卫视.png",
-      "source": "Previously selected",
-      "url": "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
-      "checked_at": 1797587372.4712346,
-      "probe_ms": 11039
-    },
-    {
-      "name": "厦门卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/xmws.m3u8",
-      "checked_at": 1797587378.7670343,
-      "probe_ms": 12231
-    },
-    {
-      "name": "吉林卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png",
-      "source": "CCSH",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
-      "checked_at": 1797587381.50953,
-      "probe_ms": 13993
-    },
-    {
-      "name": "四川卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png",
-      "source": "CCSH",
-      "url": "http://204.12.221.218:8181/3m1080p/scws.m3u8",
-      "checked_at": 1797587382.0102854,
-      "probe_ms": 14087
-    },
-    {
-      "name": "天津卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png",
-      "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/tjws.m3u8",
-      "checked_at": 1797587385.4592674,
-      "probe_ms": 13135
-    },
-    {
-      "name": "宁夏卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/nxws.m3u8",
-      "checked_at": 1797587385.847833,
-      "probe_ms": 13124
-    },
-    {
-      "name": "安徽卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/ahwshd.m3u8",
-      "checked_at": 1797587398.0664039,
-      "probe_ms": 13301
-    },
-    {
-      "name": "山东卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/sdwshd.m3u8",
-      "checked_at": 1797587401.6594431,
-      "probe_ms": 12132
-    },
-    {
-      "name": "山西卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/sxwshd.m3u8",
-      "checked_at": 1797587406.0177782,
-      "probe_ms": 11871
-    },
-    {
-      "name": "广东体育",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东体育.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/gdty.m3u8",
-      "checked_at": 1797587406.7503028,
-      "probe_ms": 12121
-    },
-    {
-      "name": "广东新闻",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/gdxw.m3u8",
-      "checked_at": 1797587410.7582982,
-      "probe_ms": 12170
-    },
-    {
-      "name": "广东民生",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东民生.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/gdgg.m3u8",
-      "checked_at": 1797587411.6436422,
-      "probe_ms": 12668
-    },
-    {
-      "name": "广州新闻",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州新闻.png",
-      "source": "CCSH",
-      "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
-      "checked_at": 1797587421.4243374,
-      "probe_ms": 11084
-    },
-    {
-      "name": "广州综合",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州综合.png",
-      "source": "CCSH",
-      "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
-      "checked_at": 1797587420.955114,
-      "probe_ms": 10069
-    },
-    {
-      "name": "广西卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/gxwshd.m3u8",
-      "checked_at": 1797587426.1402097,
-      "probe_ms": 12284
-    },
-    {
-      "name": "新疆卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/xjws.m3u8",
-      "checked_at": 1797587432.2421558,
-      "probe_ms": 13127
-    },
-    {
-      "name": "江苏卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png",
-      "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/jsws.m3u8",
-      "checked_at": 1797587434.0821567,
-      "probe_ms": 13127
-    },
-    {
-      "name": "江西卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/jxwshd.m3u8",
-      "checked_at": 1797587433.6043117,
-      "probe_ms": 12180
-    },
-    {
-      "name": "河北卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png",
-      "source": "CCSH",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
-      "checked_at": 1797587436.4138653,
-      "probe_ms": 12130
-    },
-    {
-      "name": "河南卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/hawshd.m3u8",
-      "checked_at": 1797587450.1393359,
-      "probe_ms": 11870
-    },
-    {
-      "name": "湖北卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-      "source": "CCSH",
-      "url": "http://204.12.221.218:8181/3m1080p/hbws.m3u8",
-      "checked_at": 1797587459.4682708,
-      "probe_ms": 12254
-    },
-    {
-      "name": "湖南卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/hnwshd.m3u8",
-      "checked_at": 1797587460.5555325,
-      "probe_ms": 12142
-    },
-    {
-      "name": "甘肃卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/gswshd.m3u8",
-      "checked_at": 1797587461.5703514,
-      "probe_ms": 13154
-    },
-    {
-      "name": "西藏卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/xzws.m3u8",
-      "checked_at": 1797587462.4739113,
-      "probe_ms": 12875
-    },
-    {
-      "name": "贵州卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png",
-      "source": "CCSH",
-      "url": "http://192.151.150.154/live/gzwshd.m3u8",
-      "checked_at": 1797587473.6820774,
-      "probe_ms": 13126
-    },
-    {
-      "name": "辽宁卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/lnwshd.m3u8",
-      "checked_at": 1797587475.076547,
-      "probe_ms": 13121
-    },
-    {
-      "name": "重庆卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/cqwshd.m3u8",
-      "checked_at": 1797587477.165086,
-      "probe_ms": 12156
-    },
-    {
-      "name": "陕西卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png",
-      "source": "CCSH",
-      "url": "http://107.150.60.122/live/snwshd.m3u8",
-      "checked_at": 1797587484.3463855,
-      "probe_ms": 13134
-    },
-    {
-      "name": "青海卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png",
-      "source": "CCSH",
-      "url": "http://198.204.228.26/live/qhws.m3u8",
-      "checked_at": 1797587486.8649383,
-      "probe_ms": 12167
-    },
-    {
-      "name": "黑龙江卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png",
-      "source": "CCSH",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
-      "checked_at": 1797587487.6566677,
-      "probe_ms": 12063
-    },
-    {
-      "name": "广东卫视",
-      "url": "http://183.11.239.36:808/hls/80/index.m3u8",
-      "logo": "",
-      "source": "Selected direct candidate",
-      "checked_at": 1797587266.7516017,
-      "probe_ms": 22448
-    },
-    {
-      "name": "深圳卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",
-      "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/szwshd.m3u8",
-      "checked_at": 1797587287.3511019,
-      "probe_ms": 12127
+      "checked_at": 1797759111.5602522,
+      "probe_ms": 92814
     },
     {
       "name": "浙江卫视",
       "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
       "source": "CCSH",
       "url": "http://192.151.150.154/live/zjws4k.m3u8",
-      "checked_at": 1797587255.071688,
-      "probe_ms": 13107
+      "checked_at": 1797759041.8420057,
+      "probe_ms": 11886
     },
     {
       "name": "大湾区卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大湾区卫视.png",
       "source": "CCSH",
-      "url": "http://192.151.150.154/live/nfws.m3u8",
-      "checked_at": 1797587254.1046307,
-      "probe_ms": 12132
+      "url": "http://198.204.228.26/live/nfws.m3u8",
+      "checked_at": 1797759030.0801878,
+      "probe_ms": 11329
+    },
+    {
+      "name": "广东珠江",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/gdzj.m3u8",
+      "checked_at": 1797759030.0990286,
+      "probe_ms": 11346
     },
     {
       "name": "CCTV1",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/cctv1hd.m3u8",
-      "checked_at": 1797587266.3462372,
-      "probe_ms": 12118
+      "url": "http://173.208.234.146/live/cctv1.m3u8",
+      "checked_at": 1797759041.4697993,
+      "probe_ms": 11322
     },
     {
       "name": "CCTV2",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png",
       "source": "CCSH",
-      "url": "http://192.151.150.154/live/cctv2hd.m3u8",
-      "checked_at": 1797587269.2022212,
-      "probe_ms": 12124
+      "url": "http://173.208.234.146/live/cctv2.m3u8",
+      "checked_at": 1797759052.7670553,
+      "probe_ms": 11363
     },
     {
       "name": "CCTV3",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png",
       "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/cctv3.m3u8",
-      "checked_at": 1797587280.3837047,
-      "probe_ms": 13129
+      "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+      "checked_at": 1797759064.1262875,
+      "probe_ms": 11332
     },
     {
       "name": "CCTV4",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png",
       "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/cctv4.m3u8",
-      "checked_at": 1797587280.3217542,
-      "probe_ms": 13130
+      "url": "http://107.150.60.122/live/cctv4hd.m3u8",
+      "checked_at": 1797759065.4727192,
+      "probe_ms": 11325
     },
     {
       "name": "CCTV5",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png",
       "source": "CCSH",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
-      "checked_at": 1797587290.675217,
-      "probe_ms": 12135
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009",
+      "checked_at": 1797759075.4432957,
+      "probe_ms": 11368
     },
     {
       "name": "CCTV5+",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5+.png",
-      "source": "CCSH",
-      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
-      "checked_at": 1797587295.0372746,
-      "probe_ms": 12079
+      "source": "Previously selected",
+      "url": "http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv",
+      "checked_at": 1797759076.9524467,
+      "probe_ms": 12223
     },
     {
       "name": "CCTV6",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/cctv6hd.m3u8",
-      "checked_at": 1797587293.454553,
-      "probe_ms": 12133
+      "url": "http://173.208.212.130:8181/720p/cctv6.m3u8",
+      "checked_at": 1797759086.964591,
+      "probe_ms": 11325
     },
     {
       "name": "CCTV7",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png",
       "source": "CCSH",
-      "url": "http://192.151.150.154/live/cctv7hd.m3u8",
-      "checked_at": 1797587304.8885396,
-      "probe_ms": 12124
+      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+      "checked_at": 1797759087.810337,
+      "probe_ms": 11338
     },
     {
       "name": "CCTV8",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png",
       "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
-      "checked_at": 1797587304.6493006,
-      "probe_ms": 12130
+      "url": "http://173.208.234.146/live/cctv8.m3u8",
+      "checked_at": 1797759089.1124136,
+      "probe_ms": 11309
+    },
+    {
+      "name": "CCTV9",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV9.png",
+      "source": "CCSH",
+      "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+      "checked_at": 1797759099.1090906,
+      "probe_ms": 11311
     },
     {
       "name": "CCTV10",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV10.png",
       "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-      "checked_at": 1797587314.9269853,
-      "probe_ms": 12129
+      "url": "http://173.208.234.146/live/cctv10.m3u8",
+      "checked_at": 1797759099.6642666,
+      "probe_ms": 11342
     },
     {
       "name": "CCTV11",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV11.png",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV11.png",
       "source": "CCSH",
-      "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-      "checked_at": 1797587317.697428,
-      "probe_ms": 12126
+      "url": "http://107.150.60.122/live/cctv11hd.m3u8",
+      "checked_at": 1797759109.603584,
+      "probe_ms": 11326
     },
     {
       "name": "CCTV12",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV12.png",
       "source": "CCSH",
-      "url": "http://173.208.234.146/live/cctv12.m3u8",
-      "checked_at": 1797587319.285533,
-      "probe_ms": 12119
+      "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+      "checked_at": 1797759110.4345524,
+      "probe_ms": 11309
+    },
+    {
+      "name": "CCTV13",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV13.png",
+      "source": "CCSH",
+      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+      "checked_at": 1797759112.7327297,
+      "probe_ms": 12307
     },
     {
       "name": "CCTV14",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV14.png",
       "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/cctv14.m3u8",
-      "checked_at": 1797587329.1977012,
-      "probe_ms": 12126
+      "url": "http://173.208.212.130:8181/1080p/cctv14.m3u8",
+      "checked_at": 1797759121.7438023,
+      "probe_ms": 11319
     },
     {
       "name": "CCTV15",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV15.png",
       "source": "CCSH",
-      "url": "http://173.208.212.130:8181/1080p/cctv15.m3u8",
-      "checked_at": 1797587335.4821897,
-      "probe_ms": 12129
+      "url": "http://198.204.228.26/live/cctv15hd.m3u8",
+      "checked_at": 1797759122.3647768,
+      "probe_ms": 11332
     },
     {
       "name": "CCTV16",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV16.png",
       "source": "CCSH",
-      "url": "http://173.208.212.130:8181/720p/cctv16.m3u8",
-      "checked_at": 1797587341.3027604,
-      "probe_ms": 13228
+      "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
+      "checked_at": 1797759125.0273824,
+      "probe_ms": 12294
     },
     {
       "name": "CCTV17",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/cctv17hd.m3u8",
-      "checked_at": 1797587345.0045679,
-      "probe_ms": 14185
+      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "checked_at": 1797759133.2500892,
+      "probe_ms": 12344
     },
     {
       "name": "三沙卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/ssws.m3u8",
-      "checked_at": 1797587342.111373,
-      "probe_ms": 12125
+      "url": "http://107.150.60.122/live/ssws.m3u8",
+      "checked_at": 1797759133.070171,
+      "probe_ms": 11308
     },
     {
       "name": "东南卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/dnwshd.m3u8",
-      "checked_at": 1797587343.5634208,
-      "probe_ms": 12359
+      "url": "http://107.150.60.122/live/dnwshd.m3u8",
+      "checked_at": 1797759135.1872873,
+      "probe_ms": 12319
     },
     {
       "name": "东方卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/dfwshd.m3u8",
-      "checked_at": 1797587361.4316814,
-      "probe_ms": 20102
+      "url": "http://107.150.60.122/live/dfwshd.m3u8",
+      "checked_at": 1797759145.4055793,
+      "probe_ms": 12336
     },
     {
       "name": "东森美洲卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东森美洲卫视.png",
       "source": "Previously selected",
-      "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
-      "checked_at": 1797587350.9352527,
-      "probe_ms": 7749
+      "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
+      "checked_at": 1797759141.3780944,
+      "probe_ms": 7703
     },
     {
       "name": "云南卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/ynwshd.m3u8",
-      "checked_at": 1797587366.5354824,
-      "probe_ms": 13306
+      "url": "http://192.151.150.154/live/ynwshd.m3u8",
+      "checked_at": 1797759149.4618716,
+      "probe_ms": 12236
+    },
+    {
+      "name": "人间卫视",
+      "logo": "https://tb.zbds.top/logo/人间卫视.png",
+      "source": "Previously selected",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "checked_at": 1797759157.816221,
+      "probe_ms": 13433
     },
     {
       "name": "兵团卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png",
       "source": "CCSH",
-      "url": "http://198.204.228.26/live/btws.m3u8",
-      "checked_at": 1797587367.923088,
-      "probe_ms": 12223
+      "url": "http://192.151.150.154/live/btws.m3u8",
+      "checked_at": 1797759157.7013779,
+      "probe_ms": 11244
     },
     {
       "name": "内蒙古卫视",
       "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",
       "source": "CCSH",
       "url": "http://192.151.150.154/live/nmgws.m3u8",
-      "checked_at": 1797587372.3242815,
-      "probe_ms": 13138
+      "checked_at": 1797759172.882627,
+      "probe_ms": 13348
     },
     {
       "name": "农林卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png",
+      "source": "Previously selected",
+      "url": "http://222.90.21.30:9901/hls/66/index.m3u8",
+      "checked_at": 1797759164.027508,
+      "probe_ms": 14840
+    },
+    {
+      "name": "北京卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png",
       "source": "CCSH",
-      "url": "http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8",
-      "checked_at": 1797587372.723639,
-      "probe_ms": 10568
+      "url": "http://107.150.60.122/live/bjwshd.m3u8",
+      "checked_at": 1797759169.0164704,
+      "probe_ms": 11280
     },
     {
       "name": "南方卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南方卫视.png",
       "source": "Previously selected",
-      "url": "http://74.91.26.218:82/live/nfws.m3u8",
-      "checked_at": 1797587384.598612,
-      "probe_ms": 12127
+      "url": "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
+      "checked_at": 1797759174.9645357,
+      "probe_ms": 17148
     },
     {
       "name": "厦门卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png",
       "source": "CCSH",
-      "url": "http://192.151.150.154/live/xmws.m3u8",
-      "checked_at": 1797587389.526996,
-      "probe_ms": 10760
+      "url": "http://198.204.228.26/live/xmws.m3u8",
+      "checked_at": 1797759173.4241006,
+      "probe_ms": 11310
     },
     {
       "name": "吉林卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png",
       "source": "CCSH",
-      "url": "http://107.150.60.122/live/jlwshd.m3u8",
-      "checked_at": 1797587394.6293528,
-      "probe_ms": 13120
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
+      "checked_at": 1797759180.5737407,
+      "probe_ms": 11557
     },
     {
       "name": "四川卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png",
       "source": "CCSH",
-      "url": "http://204.12.221.218:8181/3m1080p/scwshd.m3u8",
-      "checked_at": 1797587394.1465101,
-      "probe_ms": 12136
+      "url": "http://204.12.221.218:8181/3m1080p/scws.m3u8",
+      "checked_at": 1797759181.4947906,
+      "probe_ms": 12329
     },
     {
       "name": "天津卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png",
       "source": "CCSH",
       "url": "http://173.208.212.130:8181/720p/tjwshd.m3u8",
-      "checked_at": 1797587398.5884538,
-      "probe_ms": 13129
+      "checked_at": 1797759197.9688218,
+      "probe_ms": 12776
     },
     {
       "name": "宁夏卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png",
       "source": "CCSH",
       "url": "http://198.204.228.26/live/nxws.m3u8",
-      "checked_at": 1797587398.9758358,
-      "probe_ms": 13128
+      "checked_at": 1797759200.1711333,
+      "probe_ms": 12329
     },
     {
       "name": "安徽卫视",
       "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",
       "source": "CCSH",
       "url": "http://173.208.212.130:8181/720p/ahws.m3u8",
-      "checked_at": 1797587410.339742,
-      "probe_ms": 12273
+      "checked_at": 1797759209.8196042,
+      "probe_ms": 12474
+    },
+    {
+      "name": "山东卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/sdwshd.m3u8",
+      "checked_at": 1797759198.5945652,
+      "probe_ms": 12321
+    },
+    {
+      "name": "山西卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png",
+      "source": "CCSH",
+      "url": "http://107.150.60.122/live/sxwshd.m3u8",
+      "checked_at": 1797759204.1917915,
+      "probe_ms": 11263
+    },
+    {
+      "name": "广东体育",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东体育.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/gdty.m3u8",
+      "checked_at": 1797759205.1057963,
+      "probe_ms": 11299
+    },
+    {
+      "name": "广东新闻",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/gdxw.m3u8",
+      "checked_at": 1797759211.4990613,
+      "probe_ms": 11328
+    },
+    {
+      "name": "广东民生",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东民生.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/gdgg.m3u8",
+      "checked_at": 1797759221.0617254,
+      "probe_ms": 11242
+    },
+    {
+      "name": "广州新闻",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州新闻.png",
+      "source": "CCSH",
+      "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
+      "checked_at": 1797759221.170488,
+      "probe_ms": 10835
+    },
+    {
+      "name": "广州综合",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州综合.png",
+      "source": "CCSH",
+      "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
+      "checked_at": 1797759221.231633,
+      "probe_ms": 10299
+    },
+    {
+      "name": "广西卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/gxwshd.m3u8",
+      "checked_at": 1797759224.09288,
+      "probe_ms": 12550
+    },
+    {
+      "name": "延边卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://gmxw.7766.org:808/hls/15/index.m3u8",
+      "checked_at": 1797759255.8835833,
+      "probe_ms": 39455
+    },
+    {
+      "name": "新疆卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/xjws.m3u8",
+      "checked_at": 1797759228.8468745,
+      "probe_ms": 12312
+    },
+    {
+      "name": "江苏卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/720p/jsws.m3u8",
+      "checked_at": 1797759233.479075,
+      "probe_ms": 12308
+    },
+    {
+      "name": "江西卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/jxwshd.m3u8",
+      "checked_at": 1797759234.4043965,
+      "probe_ms": 13173
+    },
+    {
+      "name": "河北卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png",
+      "source": "CCSH",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
+      "checked_at": 1797759243.8900137,
+      "probe_ms": 11522
+    },
+    {
+      "name": "河南卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png",
+      "source": "CCSH",
+      "url": "http://107.150.60.122/live/hawshd.m3u8",
+      "checked_at": 1797759248.6781042,
+      "probe_ms": 12264
+    },
+    {
+      "name": "海南卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://183.11.239.36:808/hls/124/index.m3u8",
+      "checked_at": 1797759276.6022122,
+      "probe_ms": 35427
+    },
+    {
+      "name": "湖北卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://204.12.221.218:8181/3m1080p/hbws.m3u8",
+      "checked_at": 1797759256.171632,
+      "probe_ms": 11331
+    },
+    {
+      "name": "湖南卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png",
+      "source": "CCSH",
+      "url": "http://74.91.26.218:82/live/hnwshd.m3u8",
+      "checked_at": 1797759257.598641,
+      "probe_ms": 11798
+    },
+    {
+      "name": "甘肃卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/gswshd.m3u8",
+      "checked_at": 1797759257.9521227,
+      "probe_ms": 11309
+    },
+    {
+      "name": "西藏卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/xzws.m3u8",
+      "checked_at": 1797759269.842156,
+      "probe_ms": 12243
+    },
+    {
+      "name": "贵州卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/gzwshd.m3u8",
+      "checked_at": 1797759273.3225994,
+      "probe_ms": 12338
+    },
+    {
+      "name": "辽宁卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png",
+      "source": "CCSH",
+      "url": "http://107.150.60.122/live/lnwshd.m3u8",
+      "checked_at": 1797759279.8138344,
+      "probe_ms": 12329
+    },
+    {
+      "name": "重庆卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/cqwshd.m3u8",
+      "checked_at": 1797759281.5414932,
+      "probe_ms": 11357
+    },
+    {
+      "name": "陕西卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png",
+      "source": "CCSH",
+      "url": "http://107.150.60.122/live/snwshd.m3u8",
+      "checked_at": 1797759287.079243,
+      "probe_ms": 11326
+    },
+    {
+      "name": "青海卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/qhws.m3u8",
+      "checked_at": 1797759289.0277164,
+      "probe_ms": 12425
+    },
+    {
+      "name": "黑龙江卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png",
+      "source": "CCSH",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
+      "checked_at": 1797759293.8032126,
+      "probe_ms": 11569
+    },
+    {
+      "name": "TVB翡翠台",
+      "url": "http://183.239.108.37:1698/hls/92/index.m3u8",
+      "logo": "",
+      "source": "Selected direct candidate",
+      "checked_at": 1797759075.6390061,
+      "probe_ms": 44287
+    },
+    {
+      "name": "广东卫视",
+      "url": "http://183.11.239.36:808/hls/80/index.m3u8",
+      "logo": "",
+      "source": "Selected direct candidate",
+      "checked_at": 1797759064.729703,
+      "probe_ms": 23624
+    },
+    {
+      "name": "深圳卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://74.91.26.218:82/live/szwshd.m3u8",
+      "checked_at": 1797759122.8682082,
+      "probe_ms": 11308
+    },
+    {
+      "name": "浙江卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/zjwshd.m3u8",
+      "checked_at": 1797759054.147115,
+      "probe_ms": 12305
+    },
+    {
+      "name": "大湾区卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大湾区卫视.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/nfws.m3u8",
+      "checked_at": 1797759041.4039133,
+      "probe_ms": 11324
+    },
+    {
+      "name": "CCTV1",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/cctv1hd.m3u8",
+      "checked_at": 1797759052.79412,
+      "probe_ms": 11324
+    },
+    {
+      "name": "CCTV2",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/cctv2hd.m3u8",
+      "checked_at": 1797759064.075242,
+      "probe_ms": 11308
+    },
+    {
+      "name": "CCTV3",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/720p/cctv3.m3u8",
+      "checked_at": 1797759076.4720464,
+      "probe_ms": 12346
+    },
+    {
+      "name": "CCTV4",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/720p/cctv4.m3u8",
+      "checked_at": 1797759077.803277,
+      "probe_ms": 12331
+    },
+    {
+      "name": "CCTV5",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png",
+      "source": "CCSH",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+      "checked_at": 1797759087.798137,
+      "probe_ms": 12355
+    },
+    {
+      "name": "CCTV5+",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5+.png",
+      "source": "CCSH",
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
+      "checked_at": 1797759088.32164,
+      "probe_ms": 11369
+    },
+    {
+      "name": "CCTV6",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/cctv6hd.m3u8",
+      "checked_at": 1797759098.2776678,
+      "probe_ms": 11313
+    },
+    {
+      "name": "CCTV7",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/cctv7hd.m3u8",
+      "checked_at": 1797759099.1253443,
+      "probe_ms": 11315
+    },
+    {
+      "name": "CCTV8",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
+      "checked_at": 1797759100.4257174,
+      "probe_ms": 11313
+    },
+    {
+      "name": "CCTV9",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV9.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+      "checked_at": 1797759110.4244668,
+      "probe_ms": 11315
+    },
+    {
+      "name": "CCTV10",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV10.png",
+      "source": "CCSH",
+      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+      "checked_at": 1797759111.0321875,
+      "probe_ms": 11368
+    },
+    {
+      "name": "CCTV11",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV11.png",
+      "source": "CCSH",
+      "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+      "checked_at": 1797759120.9062142,
+      "probe_ms": 11303
+    },
+    {
+      "name": "CCTV12",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV12.png",
+      "source": "CCSH",
+      "url": "http://173.208.234.146/live/cctv12.m3u8",
+      "checked_at": 1797759121.7621005,
+      "probe_ms": 11328
+    },
+    {
+      "name": "CCTV14",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV14.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/720p/cctv14.m3u8",
+      "checked_at": 1797759133.06921,
+      "probe_ms": 11325
+    },
+    {
+      "name": "CCTV15",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV15.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/1080p/cctv15.m3u8",
+      "checked_at": 1797759133.6744256,
+      "probe_ms": 11310
+    },
+    {
+      "name": "CCTV16",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV16.png",
+      "source": "CCSH",
+      "url": "http://173.208.212.130:8181/720p/cctv16.m3u8",
+      "checked_at": 1797759137.225718,
+      "probe_ms": 12198
+    },
+    {
+      "name": "CCTV17",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/cctv17hd.m3u8",
+      "checked_at": 1797759146.457421,
+      "probe_ms": 13207
+    },
+    {
+      "name": "三沙卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/ssws.m3u8",
+      "checked_at": 1797759144.382782,
+      "probe_ms": 11313
+    },
+    {
+      "name": "东南卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/dnwshd.m3u8",
+      "checked_at": 1797759146.8156192,
+      "probe_ms": 11628
+    },
+    {
+      "name": "东方卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/dfwshd.m3u8",
+      "checked_at": 1797759157.7358937,
+      "probe_ms": 12330
+    },
+    {
+      "name": "东森美洲卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东森美洲卫视.png",
+      "source": "Previously selected",
+      "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
+      "checked_at": 1797759149.1869988,
+      "probe_ms": 7809
+    },
+    {
+      "name": "云南卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/ynwshd.m3u8",
+      "checked_at": 1797759162.113727,
+      "probe_ms": 12652
+    },
+    {
+      "name": "兵团卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/btws.m3u8",
+      "checked_at": 1797759169.1659656,
+      "probe_ms": 11465
+    },
+    {
+      "name": "农林卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png",
+      "source": "CCSH",
+      "url": "http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8",
+      "checked_at": 1797759175.6170766,
+      "probe_ms": 11590
+    },
+    {
+      "name": "南方卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南方卫视.png",
+      "source": "Previously selected",
+      "url": "http://74.91.26.218:82/live/nfws.m3u8",
+      "checked_at": 1797759186.2730126,
+      "probe_ms": 11308
+    },
+    {
+      "name": "厦门卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/xmws.m3u8",
+      "checked_at": 1797759184.7275412,
+      "probe_ms": 11303
+    },
+    {
+      "name": "吉林卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png",
+      "source": "CCSH",
+      "url": "http://107.150.60.122/live/jlwshd.m3u8",
+      "checked_at": 1797759192.9283133,
+      "probe_ms": 12355
+    },
+    {
+      "name": "四川卫视",
+      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png",
+      "source": "CCSH",
+      "url": "http://204.12.221.218:8181/3m1080p/scwshd.m3u8",
+      "checked_at": 1797759193.8066251,
+      "probe_ms": 12312
+    },
+    {
+      "name": "天津卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/tjwshd.m3u8",
+      "checked_at": 1797759210.335275,
+      "probe_ms": 12366
     },
     {
       "name": "山东卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png",
       "source": "CCSH",
       "url": "http://204.12.221.218:8181/3m1080p/sdws.m3u8",
-      "checked_at": 1797587413.8563476,
-      "probe_ms": 12197
+      "checked_at": 1797759210.9324615,
+      "probe_ms": 12338
     },
     {
       "name": "山西卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png",
       "source": "CCSH",
       "url": "http://204.12.221.218:8181/3m1080p/sxws.m3u8",
-      "checked_at": 1797587419.1150398,
-      "probe_ms": 13097
+      "checked_at": 1797759216.535095,
+      "probe_ms": 12343
     },
     {
       "name": "广东体育",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东体育.png",
       "source": "CCSH",
       "url": "http://198.204.228.26/live/gdty.m3u8",
-      "checked_at": 1797587418.87579,
-      "probe_ms": 12125
+      "checked_at": 1797759216.4287555,
+      "probe_ms": 11323
     },
     {
       "name": "广东民生",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东民生.png",
       "source": "CCSH",
       "url": "http://192.151.150.154/live/gdgg.m3u8",
-      "checked_at": 1797587424.283462,
-      "probe_ms": 12640
+      "checked_at": 1797759232.3680182,
+      "probe_ms": 11306
     },
     {
       "name": "广西卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png",
       "source": "CCSH",
       "url": "http://192.151.150.154/live/gxwshd.m3u8",
-      "checked_at": 1797587438.268856,
-      "probe_ms": 12129
+      "checked_at": 1797759236.413659,
+      "probe_ms": 12321
+    },
+    {
+      "name": "新疆卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://198.204.228.26/live/xjws.m3u8",
+      "checked_at": 1797759241.1754546,
+      "probe_ms": 12329
     },
     {
       "name": "江苏卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png",
       "source": "CCSH",
       "url": "http://173.208.212.130:8181/1080p/jsws.m3u8",
-      "checked_at": 1797587447.2138245,
-      "probe_ms": 13132
-    },
-    {
-      "name": "江西卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png",
-      "source": "CCSH",
-      "url": "http://204.12.221.218:8181/3m1080p/jxws.m3u8",
-      "checked_at": 1797587448.416717,
-      "probe_ms": 14812
-    },
-    {
-      "name": "河北卫视",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-      "source": "CCSH",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd",
-      "checked_at": 1797587448.413797,
-      "probe_ms": 12000
+      "checked_at": 1797759245.800486,
+      "probe_ms": 12321
     },
     {
       "name": "河南卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png",
       "source": "CCSH",
       "url": "http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009",
-      "checked_at": 1797587461.9555755,
-      "probe_ms": 11816
+      "checked_at": 1797759260.984806,
+      "probe_ms": 12307
     },
     {
-      "name": "甘肃卫视",
-      "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png",
+      "name": "湖北卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
       "source": "CCSH",
-      "url": "http://192.151.150.154/live/gswshd.m3u8",
-      "checked_at": 1797587474.6973345,
-      "probe_ms": 13127
+      "url": "http://107.150.60.122/live/hbwshd.m3u8",
+      "checked_at": 1797759267.4846444,
+      "probe_ms": 11313
+    },
+    {
+      "name": "西藏卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws",
+      "checked_at": 1797759282.2340925,
+      "probe_ms": 12276
     },
     {
       "name": "贵州卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png",
       "source": "CCSH",
       "url": "http://198.204.228.26/live/gzwshd.m3u8",
-      "checked_at": 1797587485.8072014,
-      "probe_ms": 12125
+      "checked_at": 1797759285.6339564,
+      "probe_ms": 12311
     },
     {
       "name": "辽宁卫视",
       "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png",
       "source": "CCSH",
       "url": "http://198.204.228.26/live/lnwshd.m3u8",
-      "checked_at": 1797587487.1963813,
-      "probe_ms": 12120
+      "checked_at": 1797759292.1461787,
+      "probe_ms": 12332
+    },
+    {
+      "name": "重庆卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://107.150.60.122/live/cqwshd.m3u8",
+      "checked_at": 1797759292.8674493,
+      "probe_ms": 11326
+    },
+    {
+      "name": "陕西卫视",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
+      "source": "CCSH",
+      "url": "http://192.151.150.154/live/snwshd.m3u8",
+      "checked_at": 1797759297.320881,
+      "probe_ms": 10242
     },
     {
       "name": "青海卫视",
       "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png",
       "source": "CCSH",
       "url": "http://192.151.150.154/live/qhws.m3u8",
-      "checked_at": 1797587498.742133,
-      "probe_ms": 11877
+      "checked_at": 1797759300.2959888,
+      "probe_ms": 11268
     },
     {
       "name": "黑龙江卫视",
       "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
       "source": "CCSH",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
-      "checked_at": 1797587499.6492078,
-      "probe_ms": 11993
+      "checked_at": 1797759305.176671,
+      "probe_ms": 11373
     }
   ]
 }
