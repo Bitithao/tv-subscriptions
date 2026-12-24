@@ -1,37 +1,40 @@
 {
-  "checked_at_utc": "2026-12-22T10:29:51.753251+00:00",
+  "checked_at_utc": "2026-12-24T10:40:15.646470+00:00",
   "location": "GitHub hosted runner",
   "published": true,
   "candidates": 152,
   "unapproved_candidates_not_requested": 764,
   "channels_passed": 66,
-  "backup_channels": 51,
-  "failed_probes": 9,
+  "backup_channels": 52,
+  "failed_probes": 10,
   "source_errors": [],
   "missing_channels": [
     "安多卫视"
   ],
   "failure_reasons": {
     "TVB翡翠台": {
-      "HTTPError: 500": 1
+      "TimeoutError": 1
+    },
+    "广东卫视": {
+      "URLError": 1
     },
     "广东珠江": {
       "ValueError: HTML or script response rejected before reading body": 1
     },
-    "CCTV11": {
-      "ValueError: Live playlist did not advance": 1
+    "CCTV8": {
+      "ValueError: HTML or script response rejected before reading body": 1
     },
-    "CCTV17": {
-      "ValueError: Live playlist did not advance": 1
-    },
-    "内蒙古卫视": {
-      "ValueError: Live playlist did not advance": 1
-    },
-    "吉林卫视": {
+    "CCTV10": {
       "ValueError: Live playlist did not advance": 1
     },
     "安多卫视": {
       "gaierror": 1
+    },
+    "山东卫视": {
+      "ValueError: Live playlist did not advance": 1
+    },
+    "广东体育": {
+      "HTTPError: 404": 1
     },
     "广东新闻": {
       "ValueError: HTML or script response rejected before reading body": 1
@@ -50,7 +53,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.85
+      "seconds": 3.41
     },
     "ffzyapi.com": {
       "catalogue_ok": true,
@@ -60,7 +63,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.29
+      "seconds": 1.86
     },
     "zuidazy.co": {
       "catalogue_ok": true,
@@ -70,7 +73,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.55
+      "seconds": 0.45
     },
     "1080zyk4.com": {
       "catalogue_ok": true,
@@ -80,7 +83,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.61
+      "seconds": 1.64
     },
     "cj.lzcaiji.com": {
       "catalogue_ok": true,
@@ -90,7 +93,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 4.24
+      "seconds": 3.24
     },
     "ikunzy.com": {
       "catalogue_ok": true,
@@ -100,7 +103,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.79
+      "seconds": 0.65
     },
     "caiji.moduapi.cc": {
       "catalogue_ok": true,
@@ -110,7 +113,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.84
+      "seconds": 0.94
     },
     "www.huyaapi.com": {
       "catalogue_ok": true,
@@ -120,7 +123,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.64
+      "seconds": 0.81
     },
     "360zy.com": {
       "catalogue_ok": true,
@@ -130,7 +133,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.25
+      "seconds": 2.3
     }
   },
   "vod_note": "Catalogue and one poster header checked; not a malware scan or full playback guarantee. Review flags require attention; sources retained on transient cloud failures."
