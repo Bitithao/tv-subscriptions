@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T10:49:04.043563+00:00",
+  "checked_at": "2026-12-24T10:56:27.444023+00:00",
   "vod": {
     "youzhi": {
       "catalogue_ok": true,
@@ -26,9 +26,8 @@
     "liangzi": {
       "catalogue_ok": true,
       "sample": {
-        "ok": true,
-        "reason": "segment_read",
-        "episode": 1180
+        "ok": false,
+        "reason": "http_404"
       }
     },
     "feifan": {
@@ -57,12 +56,10 @@
   "live": {
     "routes_checked": 101,
     "expected_channels": 60,
-    "passing_primary": 57,
-    "passing_backup": 39,
+    "passing_primary": 59,
+    "passing_backup": 35,
     "unavailable_channels": [
-      "凤凰中文",
-      "凤凰资讯",
-      "南方卫视"
+      "凤凰中文"
     ],
     "published": true,
     "retained_previous": false
