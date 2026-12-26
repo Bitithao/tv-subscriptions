@@ -1,46 +1,49 @@
 {
-  "checked_at_utc": "2026-12-24T10:40:15.646470+00:00",
+  "checked_at_utc": "2026-12-26T10:18:17.899797+00:00",
   "location": "GitHub hosted runner",
   "published": true,
-  "candidates": 152,
-  "unapproved_candidates_not_requested": 764,
-  "channels_passed": 66,
-  "backup_channels": 52,
-  "failed_probes": 10,
+  "candidates": 151,
+  "unapproved_candidates_not_requested": 828,
+  "channels_passed": 65,
+  "backup_channels": 54,
+  "failed_probes": 14,
   "source_errors": [],
   "missing_channels": [
-    "安多卫视"
+    "安多卫视",
+    "海南卫视"
   ],
   "failure_reasons": {
     "TVB翡翠台": {
       "TimeoutError": 1
     },
     "广东卫视": {
-      "URLError": 1
+      "URLError": 1,
+      "TimeoutError": 1
+    },
+    "深圳卫视": {
+      "TimeoutError": 1
     },
     "广东珠江": {
       "ValueError: HTML or script response rejected before reading body": 1
     },
-    "CCTV8": {
-      "ValueError: HTML or script response rejected before reading body": 1
-    },
-    "CCTV10": {
-      "ValueError: Live playlist did not advance": 1
+    "CCTV5": {
+      "ValueError: Live playlist did not advance": 1,
+      "ValueError: HTML or script response rejected before reading body": 3
     },
     "安多卫视": {
       "gaierror": 1
-    },
-    "山东卫视": {
-      "ValueError: Live playlist did not advance": 1
-    },
-    "广东体育": {
-      "HTTPError: 404": 1
     },
     "广东新闻": {
       "ValueError: HTML or script response rejected before reading body": 1
     },
     "延边卫视": {
+      "gaierror": 1
+    },
+    "河北卫视": {
       "ValueError: Live playlist did not advance": 1
+    },
+    "海南卫视": {
+      "TimeoutError": 1
     }
   },
   "note": "Only selected per-channel entry origins are probed. Public M3U8 redirects are bounded and checked without reading redirect-page bodies; blocked hosts and private addresses are rejected. Media must remain on the selected or resolved playlist origin. Two advancing segments are checked. This is not a safety certification or guarantee of home playback.",
@@ -53,7 +56,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.41
+      "seconds": 3.49
     },
     "ffzyapi.com": {
       "catalogue_ok": true,
@@ -63,7 +66,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.86
+      "seconds": 2.27
     },
     "zuidazy.co": {
       "catalogue_ok": true,
@@ -73,7 +76,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.45
+      "seconds": 0.52
     },
     "1080zyk4.com": {
       "catalogue_ok": true,
@@ -83,7 +86,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 1.64
+      "seconds": 2.17
     },
     "cj.lzcaiji.com": {
       "catalogue_ok": true,
@@ -93,7 +96,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 3.24
+      "seconds": 3.49
     },
     "ikunzy.com": {
       "catalogue_ok": true,
@@ -103,7 +106,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.65
+      "seconds": 0.68
     },
     "caiji.moduapi.cc": {
       "catalogue_ok": true,
@@ -123,7 +126,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 0.81
+      "seconds": 0.69
     },
     "360zy.com": {
       "catalogue_ok": true,
@@ -133,7 +136,7 @@
         "reason": "image_header_only",
         "review_required": false
       },
-      "seconds": 2.3
+      "seconds": 2.43
     }
   },
   "vod_note": "Catalogue and one poster header checked; not a malware scan or full playback guarantee. Review flags require attention; sources retained on transient cloud failures."
