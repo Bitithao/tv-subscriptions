@@ -1,12 +1,11 @@
 {
-  "checked_at": "2026-12-24T10:56:27.444023+00:00",
+  "checked_at": "2026-12-26T10:37:49.117751+00:00",
   "vod": {
     "youzhi": {
       "catalogue_ok": true,
       "sample": {
-        "ok": true,
-        "reason": "segment_read",
-        "episode": 1180
+        "ok": false,
+        "reason": "http_403"
       }
     },
     "modu": {
@@ -56,12 +55,16 @@
   "live": {
     "routes_checked": 101,
     "expected_channels": 60,
-    "passing_primary": 59,
-    "passing_backup": 35,
+    "passing_primary": 55,
+    "passing_backup": 38,
     "unavailable_channels": [
-      "凤凰中文"
+      "CCTV11",
+      "TVB翡翠台",
+      "凤凰中文",
+      "凤凰资讯",
+      "黑龙江卫视"
     ],
-    "published": true,
-    "retained_previous": false
+    "published": false,
+    "retained_previous": true
   }
 }
