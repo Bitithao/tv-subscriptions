@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T10:37:49.117751+00:00",
+  "checked_at": "2026-12-28T12:29:38.703150+00:00",
   "vod": {
     "youzhi": {
       "catalogue_ok": true,
@@ -55,16 +55,15 @@
   "live": {
     "routes_checked": 101,
     "expected_channels": 60,
-    "passing_primary": 55,
+    "passing_primary": 56,
     "passing_backup": 38,
     "unavailable_channels": [
-      "CCTV11",
-      "TVB翡翠台",
       "凤凰中文",
       "凤凰资讯",
-      "黑龙江卫视"
+      "广东民生",
+      "重庆卫视"
     ],
-    "published": false,
-    "retained_previous": true
+    "published": true,
+    "retained_previous": false
   }
 }
