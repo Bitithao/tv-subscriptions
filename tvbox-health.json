@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T11:16:14.715358+00:00",
+  "checked_at": "2027-01-01T11:51:48.165771+00:00",
   "vod": {
     "youzhi": {
       "catalogue_ok": true,
@@ -55,12 +55,13 @@
   "live": {
     "routes_checked": 101,
     "expected_channels": 60,
-    "passing_primary": 57,
-    "passing_backup": 36,
+    "passing_primary": 56,
+    "passing_backup": 31,
     "unavailable_channels": [
       "TVB翡翠台",
       "凤凰中文",
-      "凤凰资讯"
+      "凤凰资讯",
+      "广东民生"
     ],
     "published": false,
     "retained_previous": true
